@@ -1,5 +1,7 @@
 # Niche MCP: your niche, followed for you
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sailquery-niche-mcp-cdddefd0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sailquery-niche-mcp-cdddefd0)
+
 Niche follows the news in your field and brings the briefing into your assistant.
 Read what changed, inspect the reporting, research a topic, and explore angles on
 a story, with links back to the sources.
